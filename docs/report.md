@@ -3,7 +3,7 @@ title: "Software Engineering — TSIS #01 Report"
 subtitle: "Vibe-coded trilingual personal website"
 ---
 
-**Student:** [Surname Name] **Student ID:** [ID] **Date:** 6 December 2026
+**Student:** Tanatar Aruzhan **Student ID:** 24B032049 **Date:** 6 December 2026
 **Vibe-coding / AI tool:** Claude (claude.ai chat, model Claude Sonnet 5.5) **Hosting:** InfinityFree (free subdomain)
 **Public URL:** https://[YOUR-ID].freedev.app **Repository:** [GitHub link] **Final commit:** [hash]
 
