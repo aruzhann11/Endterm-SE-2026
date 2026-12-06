@@ -11,6 +11,7 @@ function render(lang){
  document.documentElement.lang=lang;document.title=c.meta.title;
  $('meta[name=description]').setAttribute('content',c.meta.desc);
  document.querySelectorAll('[data-i18n]').forEach(n=>{n.textContent=path(c,n.dataset.i18n)||''});
+ document.querySelectorAll('[data-i18n-alt]').forEach(n=>{n.alt=path(c,n.dataset.i18nAlt)||''});
  fill('#nav',Object.keys(c.nav),k=>{const a=el('a',null,c.nav[k]);a.href='#'+k;return a});
  fill('#edu',c.edu.items,i=>{const li=el('li','reveal');li.append(el('span','when',i.when),el('h3',null,i.title),el('p',null,i.text));return li});
  fill('#subj',c.subj.items,s=>el('li','reveal',s));
@@ -36,6 +37,7 @@ let so;function spy(){
  so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
  document.querySelectorAll('main section').forEach(s=>so.observe(s));
 }
+const ph=$('.portrait');if(ph){ph.addEventListener('error',()=>ph.remove())}
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.lang)));
 const root=document.documentElement,tb=$('#theme');
 const savedTheme=store.get('theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');
