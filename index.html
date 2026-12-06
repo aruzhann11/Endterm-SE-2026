@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio</title>
+<meta name="description" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap&subset=cyrillic,cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip"></a>
+<div class="bg" aria-hidden="true"><span class="sun"></span></div>
+
+<header class="top">
+  <a class="brand" href="#home" aria-label="Home"><span class="dot"></span><span data-i18n="brand"></span></a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="tools">
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="kk" lang="kk">ҚАЗ</button>
+      <button data-lang="ru" lang="ru">РУС</button>
+      <button data-lang="en" lang="en">ENG</button>
+    </div>
+    <button id="theme" class="icon" aria-label="Theme">◐</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="home" class="hero">
+    <p class="hi" data-i18n="hero.hi"></p>
+    <h1 data-i18n="hero.name"></h1>
+    <p class="role" data-i18n="hero.role"></p>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <div class="cta">
+      <a class="btn primary" href="#projects" data-i18n="hero.cta1"></a>
+      <a class="btn" href="#contact" data-i18n="hero.cta2"></a>
+    </div>
+  </section>
+
+  <section id="about"><h2 data-i18n="about.title"></h2><p class="prose" data-i18n="about.text"></p></section>
+  <section id="education"><h2 data-i18n="edu.title"></h2><ol class="timeline" id="edu"></ol></section>
+  <section id="subjects"><h2 data-i18n="subj.title"></h2><ul class="chips" id="subj"></ul></section>
+  <section id="projects"><h2 data-i18n="proj.title"></h2><div class="grid" id="proj"></div></section>
+  <section id="interests">
+    <h2 data-i18n="int.title"></h2>
+    <h3 data-i18n="int.h1"></h3><ul class="chips" id="hob"></ul>
+    <h3 data-i18n="int.h2"></h3><ul class="list" id="ach"></ul>
+  </section>
+  <section id="plans"><h2 data-i18n="plans.title"></h2><div class="grid" id="plans-list"></div></section>
+  <section id="contact">
+    <h2 data-i18n="contact.title"></h2>
+    <p class="prose" data-i18n="contact.text"></p>
+    <ul class="chips" id="links"></ul>
+    <aside class="privacy"><h3 data-i18n="contact.ph"></h3><p data-i18n="contact.pt"></p></aside>
+  </section>
+</main>
+<footer><span data-i18n="ui.footer"></span></footer>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
