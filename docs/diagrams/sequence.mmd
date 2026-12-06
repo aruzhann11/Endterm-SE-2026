@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (index.html)
+  participant S as script.js
+  participant C as content.js (CONTENT)
+  V->>B: Open site (?lang= optional)
+  B->>S: DOMContentLoaded
+  S->>S: initial(): ?lang -> localStorage -> navigator.language -> ru
+  S->>C: read CONTENT[lang]
+  S->>B: render texts, lists, title, meta, html lang
+  V->>B: Click ENG button
+  B->>S: click handler
+  S->>C: read CONTENT.en
+  S->>B: re-render + save lang + update URL
+  B-->>V: Same section, English content

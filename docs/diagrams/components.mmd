@@ -1,0 +1,13 @@
+classDiagram
+  class IndexHtml{ +semantic sections +data-i18n hooks +noscript fallback }
+  class StylesCss{ +design tokens +light/dark themes +responsive rules +reduced motion }
+  class ContentJs{ +CONTENT.kk +CONTENT.ru +CONTENT.en }
+  class ScriptJs{ +initial() +render(lang) +fill() +observe() +spy() +theme toggle }
+  class CheckContent{ +compare structures +detect empty +detect placeholders }
+  class Htaccess{ +force HTTPS +UTF-8 +security headers }
+  IndexHtml --> StylesCss : links
+  IndexHtml --> ContentJs : loads
+  IndexHtml --> ScriptJs : loads
+  ScriptJs --> ContentJs : reads
+  CheckContent --> ContentJs : validates
+  Htaccess --> IndexHtml : serves securely

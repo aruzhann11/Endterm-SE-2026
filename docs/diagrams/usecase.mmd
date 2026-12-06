@@ -1,0 +1,10 @@
+flowchart LR
+  V((Visitor)) --> UC1[Read profile sections]
+  V --> UC2[Switch language kk/ru/en]
+  V --> UC3[Toggle light/dark theme]
+  V --> UC4[Open project / contact links]
+  O((Owner)) --> UC5[Edit content.js]
+  O --> UC6[Run tests/check-content.js]
+  O --> UC7[Upload release to InfinityFree]
+  UC2 -. includes .-> UC8[Update page title, meta, html lang]
+  UC2 -. includes .-> UC9[Remember choice in localStorage]
